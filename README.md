@@ -1,15 +1,18 @@
-# HR Analytics Dashboard – Power BI
+# HR Analytics Dashboard | Power BI
 
-## Project Overview
-This project presents an interactive **HR Analytics Dashboard** built using Microsoft Power BI. The dashboard focuses on employee demographics, workforce distribution, employee attrition, job satisfaction, and other HR metrics.
+## 📌 Project Overview
 
-It helps understand workforce patterns and provides insights that can support data-driven HR decisions.
+This project focuses on analyzing employee data using Microsoft Power BI to understand workforce distribution, employee attrition, job satisfaction, and salary trends.
 
-## Dashboard Preview
+The main objective of this project is to transform raw HR data into meaningful insights through an interactive dashboard that helps HR teams make data-driven decisions.
 
-![HR Analytics Dashboard](Screenshot%202026-12-11%20145817.png)
+## 📊 Dashboard Preview
 
-## Key Performance Indicators (KPIs)
+![HR Analytics Dashboard](./Dash_board_image.png)
+
+## 📈 Key Performance Indicators (KPIs)
+
+The dashboard highlights the following key metrics:
 
 | KPI | Value |
 |---|---:|
@@ -20,54 +23,58 @@ It helps understand workforce patterns and provides insights that can support da
 | Average Tenure | 7.01 |
 | Average Monthly Income | 6.50K |
 
-## Dashboard Features
+## 🔍 Dashboard Features
 
-- **Employee Overview:** Total employees and active employee count.
-- **Department Analysis:** Employee distribution across Research & Development, Sales, and Human Resources.
-- **Gender Distribution:** Male and female employee distribution.
-- **Attrition Analysis:** Employee attrition by job role, department, and overtime.
-- **Job Satisfaction:** Job satisfaction distribution by job level.
-- **Interactive Filters:** Department, Job Role, Job Satisfaction, Overtime, and Gender.
-- **Employee ID Search:** Search functionality for employee-level exploration.
+- Employee distribution by department.
+- Gender-wise employee distribution.
+- Employee attrition analysis.
+- Attrition by department and job role.
+- Overtime analysis.
+- Job satisfaction by job level.
+- Interactive filters for exploring employee data.
 
-## Key Insights
+## 💡 Key Insights
 
-- The organization has 1,470 employees, with 1,233 active employees.
+- The organization has a total of 1,470 employees.
 - A total of 237 employees have left the organization.
 - The overall employee attrition rate is 16.12%.
-- Research & Development has the highest employee count, with 961 employees.
-- The workforce includes 882 male and 588 female employees.
-- Laboratory Technicians have the highest attrition count among the displayed job roles.
-- The dashboard also compares attrition counts for employees working overtime and those not working overtime.
+- The dashboard helps identify attrition patterns across different departments and job roles.
+- Overtime and job satisfaction are analyzed to understand workforce trends.
 
-## Tools & Technologies
+## 🛠️ Tools & Technologies Used
 
 - Microsoft Power BI
 - Power Query
-- Data Visualization
+- Data Cleaning
+- Data Transformation
 - Data Analysis
-- Interactive Dashboard Design
+- Data Visualization
 
-## Project Files
+## 📁 Project Files
 
-```text
-power-bi-hr-analytics-dashboard/
-│
-├── HR_DASHBOARD_FINAL.pbix
-├── Screenshot 2026-12-11 145817.png
-└── README.md
-```
+| File Name | Description |
+|---|---|
+| `Dash_board_image.png` | HR Analytics Dashboard screenshot |
+| `HR_DASHBOARD_FINAL.pbix` | Power BI dashboard source file |
+| `README.md` | Project documentation |
 
-## How to Use
+## 🚀 How to Use This Project
 
-1. Download the `HR_DASHBOARD_FINAL.pbix` file from this repository.
-2. Open the file using Microsoft Power BI Desktop.
-3. Explore the dashboard using the available filters and employee ID search.
+1. Download or clone this repository.
+2. Download the `HR_DASHBOARD_FINAL.pbix` file.
+3. Open the file using Microsoft Power BI Desktop.
+4. Explore the interactive dashboard and analyze the HR metrics.
 
-## Project Objective
+## 🎯 Project Objective
 
-The main objective of this project is to analyze HR data, understand employee attrition patterns, explore workforce distribution, and present meaningful insights through an interactive Power BI dashboard.
+The objective of this project is to demonstrate practical skills in data analysis, data visualization, and business intelligence using Power BI.
+
+## 👨‍💻 Author
+
+**Data Analyst Portfolio Project**
+
+GitHub: [anurag2570](https://github.com/anurag2570)
 
 ---
 
-**Created as a Data Analytics Portfolio Project using Microsoft Power BI.**
+⭐ If you find this project useful, feel free to explore the repository!
