@@ -7,7 +7,7 @@ It helps understand workforce patterns and provides insights that can support da
 
 ## Dashboard Preview
 
-![HR Analytics Dashboard](Screenshot%202026-12-11%20145817.png)
+![HR Analytics Dashboard]Dash_board_image
 
 ## Key Performance Indicators (KPIs)
 
